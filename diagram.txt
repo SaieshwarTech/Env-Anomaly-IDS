@@ -1,0 +1,13 @@
+Environmental Anomaly IDS
+=========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | DHT22 (1-wire)  | --> |      ESP32        | --> | Alert -> Dashboa |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
